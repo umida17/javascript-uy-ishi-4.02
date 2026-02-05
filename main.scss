@@ -1,0 +1,632 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: rgb(55, 55, 55);
+}
+.container{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px;
+}
+header{
+    .container{
+        .navbar{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 80px;
+            .dektop{
+                display: flex;
+                align-items: center;
+                gap: 30px;
+                a{
+                    text-decoration: none;
+                    color: white;
+                    font-weight: 400;
+                    font-size: 18px;
+                    line-height: 20px;
+                }
+                a:hover{
+                    color: #C4C4C4;
+                }
+                 
+            }
+
+            a{
+                    text-decoration: none;
+                    button{
+                          color: #FFFFFF;
+                        width: 215px;
+                        height: 40px;
+                        border: 2px solid #D400B3;
+                        background: #D400B3;
+                        font-weight: 400;
+                        font-size: 18px;
+                        line-height: 20px;
+                    }
+                       
+                    
+                }
+
+                a{
+                    button:hover{
+                        background: none;
+                        color: #D400B3;
+                    }
+                }
+        }
+    }
+}
+
+main{
+    section{
+        .container{
+            h1{
+                font-weight: 400;
+                font-size: 52px;
+                line-height: 64px;
+                color: #FFFFFF;
+                text-align: center;
+                margin-bottom: 51px;
+            }
+            h1:hover{
+                color: #D400B3;
+            }
+            .cards{
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 22px;
+                margin-bottom: 100px;
+             .card{
+                width: 390px;
+                height: 275px;
+                border: 1px solid #E5E5E580;
+                border-radius: 2px;
+                padding-left: 17px;
+                padding-right: 17px;
+                position: relative;
+            .dumaloq{
+                background: #C4C4C4;
+                border-radius: 50%;
+                border: 1px solid #C4C4C4;
+                margin-top: 37px;
+                width: 50px;
+                height: 50px;
+                margin-bottom: 20px;
+               }
+               img{
+                position: absolute;
+                margin-left: 260px;
+                margin-top: -108px;
+               }
+            h2{
+                font-weight: 400;
+                font-size: 23px;
+                line-height: 32px;
+                color: #FFFFFF;
+                margin-bottom: 11px;
+               }
+             p{
+                width: 290px;
+                font-weight: 400;
+                font-size: 18px;
+                line-height: 26px;
+                color: #E5E5E5;
+             }  
+
+             }
+
+              .card1{
+                width: 390px;
+                height: 275px;
+                border: 1px solid #E5E5E580;
+                border-radius: 2px;
+                padding-left: 17px;
+                padding-right: 17px;
+                position: relative;
+            .dumaloq{
+                background: #C4C4C4;
+                border-radius: 50%;
+                border: 1px solid #C4C4C4;
+                margin-top: 37px;
+                width: 50px;
+                height: 50px;
+                margin-bottom: 20px;
+                 
+               }
+               img{
+                position: absolute;
+                margin-left: 265px;
+                margin-top: -108px;
+               
+               }
+            h2{
+                font-weight: 400;
+                font-size: 23px;
+                line-height: 32px;
+                color: #FFFFFF;
+                margin-bottom: 11px;
+               }
+             p{
+                font-weight: 400;
+                font-size: 18px;
+                line-height: 26px;
+                color: #E5E5E5;
+             }  
+
+             }
+
+              .card2{
+                width: 390px;
+                height: 275px;
+                border: 1px solid #E5E5E580;
+                border-radius: 2px;
+                padding-left: 17px;
+                padding-right: 17px;
+                position: relative;
+            .dumaloq{
+                background: #C4C4C4;
+                border-radius: 50%;
+                border: 1px solid #C4C4C4;
+                margin-top: 37px;
+                width: 50px;
+                height: 50px;
+                margin-bottom: 20px;
+                
+               }
+               img{
+                position: absolute;
+                margin-left: 265px;
+                margin-top: -108px;
+                 
+               }
+            h2{
+                font-weight: 400;
+                font-size: 23px;
+                line-height: 32px;
+                color: #FFFFFF;
+                margin-bottom: 11px;
+               }
+             p{
+                width: 290px;
+                font-weight: 400;
+                font-size: 18px;
+                line-height: 26px;
+                color: #E5E5E5;
+             }  
+
+             }
+            }
+        }
+    }
+}
+
+footer{
+    .container{
+        .finish{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            .finish1{
+                display: flex;
+                align-items: center;
+                gap: 30px;
+           a{
+                    text-decoration: none;
+                    color: white;
+                    font-weight: 400;
+                    font-size: 18px;
+                    line-height: 20px;
+                }
+                a:hover{
+                    color: #C4C4C4;
+                }
+
+            }
+            .icon{
+                display: flex;
+                gap: 15px;
+            }
+
+        }
+        .border{
+            border: 1px solid #E5E5E54D;
+            background: #E5E5E54D;
+            margin-bottom: 40px;
+        }
+        .finiw{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+           justify-content: center;
+           a{
+            color: #FFFFFF;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 20px;
+            text-decoration: none;
+           }
+        }
+        a:hover{
+            color: #C4C4C4;
+        }
+    }
+}
+
+@media(max-width:1180px){
+    main{
+        section{
+            .container{
+                .cards{
+                    flex-wrap: wrap;
+                    .card{
+                        img{
+                             width: 100%;
+                          max-width: 110px;
+                        }
+                        
+                    }
+                    .card1{
+                        img{
+                             width: 100%;
+                         max-width: 105px;
+                        }
+                         
+                    }
+                    .card2{
+                         img{
+                             width: 100%;
+                          max-width: 105px;
+                         }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media(max-width:650px){
+    header{
+        .container{
+            .navbar{
+                .dektop{
+                    a{
+                        font-size: 12px;
+                    }
+                }
+            }
+        }
+    }
+    main{
+        section{
+            .container{
+                h1{
+                    font-size: 48px;
+                }
+                .cards{
+                    flex-wrap: wrap;
+                    .card{
+                        img{
+                             width: 100%;
+                          max-width: 110px;
+                        }
+                        
+                    }
+                    .card1{
+                        img{
+                             width: 100%;
+                         max-width: 105px;
+                        }
+                         
+                    }
+                    .card2{
+                         img{
+                             width: 100%;
+                          max-width: 105px;
+                         }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media(max-width:570px){
+    header{
+        .container{
+            .navbar{
+                .dektop{
+                    a{
+                        font-size: 10px;
+                    }
+                }
+                a{
+                    button{
+                        width: 150px;
+                        height: 30px;
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+    }
+    main{
+        section{
+            .container{
+                h1{
+                    font-size: 40px;
+                }
+                .cards{
+                    flex-wrap: wrap;
+                    .card{
+                        img{
+                             width: 100%;
+                          max-width: 110px;
+                        }
+                        
+                    }
+                    .card1{
+                        img{
+                             width: 100%;
+                         max-width: 105px;
+                        }
+                         
+                    }
+                    .card2{
+                         img{
+                             width: 100%;
+                          max-width: 105px;
+                         }
+                    }
+                }
+            }
+        }
+    }
+    footer{
+        .container{
+            .finish{
+                flex-wrap: wrap;
+               gap: 20px;
+            }
+            .finiw{
+                flex-wrap: wrap;
+            }
+        }
+    }
+}
+
+@media(max-width:470px){
+    header{
+        .container{
+            .navbar{
+                .dektop{
+                    a{
+                        font-size: 10px;
+                    }
+                }
+                a{
+                    button{
+                        width: 120px;
+                        height: 30px;
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+    }
+    main{
+        section{
+            .container{
+                h1{
+                    font-size: 35px;
+                }
+                .cards{
+                    flex-wrap: wrap;
+                    .card{
+                        img{
+                             width: 100%;
+                          max-width: 110px;
+                        }
+                        
+                    }
+                    .card1{
+                        img{
+                             width: 100%;
+                         max-width: 105px;
+                        }
+                         
+                    }
+                    .card2{
+                         img{
+                             width: 100%;
+                          max-width: 105px;
+                         }
+                    }
+                }
+            }
+        }
+    }
+    footer{
+        .container{
+            .finish{
+                flex-wrap: wrap;
+               gap: 20px;
+               .finish1{
+                a{
+                    font-size: 14px;
+                }
+               }
+            }
+            .finiw{
+                flex-wrap: wrap;
+            }
+        }
+    }
+}
+
+@media(max-width:418px){
+    header{
+        .container{
+            .navbar{
+                .dektop{
+                    a{
+                        font-size: 10px;
+                    }
+                }
+                a{
+                    button{
+                        width: 80px;
+                        height: 20px;
+                        font-size: 10px;
+                    }
+                }
+            }
+        }
+    }
+    main{
+        section{
+            .container{
+                h1{
+                    font-size: 30px;
+                }
+                .cards{
+                    flex-wrap: wrap;
+                    .card{
+                        width: 350px;
+                        img{
+                             width: 100%;
+                           max-width: 70px;
+                        }
+                        
+                    }
+                    .card1{
+                        width: 350px;
+                        img{
+                             width: 100%;
+                          max-width: 65px;
+                        }
+                         
+                    }
+                    .card2{
+                        width: 350px;
+                         img{
+                               width: 100%;
+                         max-width: 65px;
+                         }
+                    }
+                }
+            }
+        }
+    }
+    footer{
+        .container{
+            .finish{
+                flex-wrap: wrap;
+               gap: 20px;
+            }
+            .finiw{
+                flex-wrap: wrap;
+            }
+        }
+    }
+}
+
+@media(max-width:380px){
+    header{
+        .container{
+            .navbar{
+                .dektop{
+                    a{
+                        font-size: 8px;
+                    }
+                }
+                a{
+                    button{
+                        width: 60px;
+                        height: 20px;
+                        font-size: 8px;
+                    }
+                }
+            }
+        }
+    }
+    main{
+        section{
+            .container{
+                h1{
+                    font-size: 28px;
+                }
+                .cards{
+                    flex-wrap: wrap;
+                    .card{
+                        width: 100%;
+                        height: 200px;
+                        h2{
+                            font-size: 16px;
+                        }
+                        p{
+                            font-size: 12px;
+                        }
+                        img{
+                             width: 70%;
+                           max-width: 80px;
+                           margin-left: 70%;
+                        }
+                        
+                    }
+                    .card1{
+                       width: 100%;
+                        height: 200px;
+                         h2{
+                            font-size: 16px;
+                        }
+                        p{
+                            font-size: 12px;
+                        }
+                        img{
+                              width: 70%;
+                           max-width: 80px;
+                           margin-left: 70%;
+                        }
+                         
+                    }
+                    .card2{
+                       width: 100%;
+                        height: 200px;
+                         h2{
+                            font-size: 16px;
+                        }
+                        p{
+                            font-size: 12px;
+                        }
+                         img{
+                              width: 70%;
+                           max-width: 80px;
+                           margin-left: 70%;
+                         }
+                    }
+                }
+            }
+        }
+    }
+    footer{
+        .container{
+            .finish{
+                flex-wrap: wrap;
+               gap: 20px;
+            }
+            .finiw{
+                flex-wrap: wrap;
+                a{
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+}

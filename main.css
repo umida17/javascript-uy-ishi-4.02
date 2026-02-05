@@ -1,0 +1,460 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: rgb(55, 55, 55);
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+header .container .navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+}
+header .container .navbar .dektop {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+header .container .navbar .dektop a {
+  text-decoration: none;
+  color: white;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 20px;
+}
+header .container .navbar .dektop a:hover {
+  color: #C4C4C4;
+}
+header .container .navbar a {
+  text-decoration: none;
+}
+header .container .navbar a button {
+  color: #FFFFFF;
+  width: 215px;
+  height: 40px;
+  border: 2px solid #D400B3;
+  background: #D400B3;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 20px;
+}
+header .container .navbar a button:hover {
+  background: none;
+  color: #D400B3;
+}
+
+main section .container h1 {
+  font-weight: 400;
+  font-size: 52px;
+  line-height: 64px;
+  color: #FFFFFF;
+  text-align: center;
+  margin-bottom: 51px;
+}
+main section .container h1:hover {
+  color: #D400B3;
+}
+main section .container .cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 100px;
+}
+main section .container .cards .card {
+  width: 390px;
+  height: 275px;
+  border: 1px solid rgba(229, 229, 229, 0.5019607843);
+  border-radius: 2px;
+  padding-left: 17px;
+  padding-right: 17px;
+  position: relative;
+}
+main section .container .cards .card .dumaloq {
+  background: #C4C4C4;
+  border-radius: 50%;
+  border: 1px solid #C4C4C4;
+  margin-top: 37px;
+  width: 50px;
+  height: 50px;
+  margin-bottom: 20px;
+}
+main section .container .cards .card img {
+  position: absolute;
+  margin-left: 260px;
+  margin-top: -108px;
+}
+main section .container .cards .card h2 {
+  font-weight: 400;
+  font-size: 23px;
+  line-height: 32px;
+  color: #FFFFFF;
+  margin-bottom: 11px;
+}
+main section .container .cards .card p {
+  width: 290px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: #E5E5E5;
+}
+main section .container .cards .card1 {
+  width: 390px;
+  height: 275px;
+  border: 1px solid rgba(229, 229, 229, 0.5019607843);
+  border-radius: 2px;
+  padding-left: 17px;
+  padding-right: 17px;
+  position: relative;
+}
+main section .container .cards .card1 .dumaloq {
+  background: #C4C4C4;
+  border-radius: 50%;
+  border: 1px solid #C4C4C4;
+  margin-top: 37px;
+  width: 50px;
+  height: 50px;
+  margin-bottom: 20px;
+}
+main section .container .cards .card1 img {
+  position: absolute;
+  margin-left: 265px;
+  margin-top: -108px;
+}
+main section .container .cards .card1 h2 {
+  font-weight: 400;
+  font-size: 23px;
+  line-height: 32px;
+  color: #FFFFFF;
+  margin-bottom: 11px;
+}
+main section .container .cards .card1 p {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: #E5E5E5;
+}
+main section .container .cards .card2 {
+  width: 390px;
+  height: 275px;
+  border: 1px solid rgba(229, 229, 229, 0.5019607843);
+  border-radius: 2px;
+  padding-left: 17px;
+  padding-right: 17px;
+  position: relative;
+}
+main section .container .cards .card2 .dumaloq {
+  background: #C4C4C4;
+  border-radius: 50%;
+  border: 1px solid #C4C4C4;
+  margin-top: 37px;
+  width: 50px;
+  height: 50px;
+  margin-bottom: 20px;
+}
+main section .container .cards .card2 img {
+  position: absolute;
+  margin-left: 265px;
+  margin-top: -108px;
+}
+main section .container .cards .card2 h2 {
+  font-weight: 400;
+  font-size: 23px;
+  line-height: 32px;
+  color: #FFFFFF;
+  margin-bottom: 11px;
+}
+main section .container .cards .card2 p {
+  width: 290px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: #E5E5E5;
+}
+
+footer .container .finish {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+footer .container .finish .finish1 {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+footer .container .finish .finish1 a {
+  text-decoration: none;
+  color: white;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 20px;
+}
+footer .container .finish .finish1 a:hover {
+  color: #C4C4C4;
+}
+footer .container .finish .icon {
+  display: flex;
+  gap: 15px;
+}
+footer .container .border {
+  border: 1px solid rgba(229, 229, 229, 0.3019607843);
+  background: rgba(229, 229, 229, 0.3019607843);
+  margin-bottom: 40px;
+}
+footer .container .finiw {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+footer .container .finiw a {
+  color: #FFFFFF;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  text-decoration: none;
+}
+footer .container a:hover {
+  color: #C4C4C4;
+}
+
+@media (max-width: 1180px) {
+  main section .container .cards {
+    flex-wrap: wrap;
+  }
+  main section .container .cards .card img {
+    width: 100%;
+    max-width: 110px;
+  }
+  main section .container .cards .card1 img {
+    width: 100%;
+    max-width: 105px;
+  }
+  main section .container .cards .card2 img {
+    width: 100%;
+    max-width: 105px;
+  }
+}
+@media (max-width: 650px) {
+  header .container .navbar .dektop a {
+    font-size: 12px;
+  }
+  main section .container h1 {
+    font-size: 48px;
+  }
+  main section .container .cards {
+    flex-wrap: wrap;
+  }
+  main section .container .cards .card img {
+    width: 100%;
+    max-width: 110px;
+  }
+  main section .container .cards .card1 img {
+    width: 100%;
+    max-width: 105px;
+  }
+  main section .container .cards .card2 img {
+    width: 100%;
+    max-width: 105px;
+  }
+}
+@media (max-width: 570px) {
+  header .container .navbar .dektop a {
+    font-size: 10px;
+  }
+  header .container .navbar a button {
+    width: 150px;
+    height: 30px;
+    font-size: 14px;
+  }
+  main section .container h1 {
+    font-size: 40px;
+  }
+  main section .container .cards {
+    flex-wrap: wrap;
+  }
+  main section .container .cards .card img {
+    width: 100%;
+    max-width: 110px;
+  }
+  main section .container .cards .card1 img {
+    width: 100%;
+    max-width: 105px;
+  }
+  main section .container .cards .card2 img {
+    width: 100%;
+    max-width: 105px;
+  }
+  footer .container .finish {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  footer .container .finiw {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 470px) {
+  header .container .navbar .dektop a {
+    font-size: 10px;
+  }
+  header .container .navbar a button {
+    width: 120px;
+    height: 30px;
+    font-size: 14px;
+  }
+  main section .container h1 {
+    font-size: 35px;
+  }
+  main section .container .cards {
+    flex-wrap: wrap;
+  }
+  main section .container .cards .card img {
+    width: 100%;
+    max-width: 110px;
+  }
+  main section .container .cards .card1 img {
+    width: 100%;
+    max-width: 105px;
+  }
+  main section .container .cards .card2 img {
+    width: 100%;
+    max-width: 105px;
+  }
+  footer .container .finish {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  footer .container .finish .finish1 a {
+    font-size: 14px;
+  }
+  footer .container .finiw {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 418px) {
+  header .container .navbar .dektop a {
+    font-size: 10px;
+  }
+  header .container .navbar a button {
+    width: 80px;
+    height: 20px;
+    font-size: 10px;
+  }
+  main section .container h1 {
+    font-size: 30px;
+  }
+  main section .container .cards {
+    flex-wrap: wrap;
+  }
+  main section .container .cards .card {
+    width: 350px;
+  }
+  main section .container .cards .card img {
+    width: 100%;
+    max-width: 70px;
+  }
+  main section .container .cards .card1 {
+    width: 350px;
+  }
+  main section .container .cards .card1 img {
+    width: 100%;
+    max-width: 65px;
+  }
+  main section .container .cards .card2 {
+    width: 350px;
+  }
+  main section .container .cards .card2 img {
+    width: 100%;
+    max-width: 65px;
+  }
+  footer .container .finish {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  footer .container .finiw {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 380px) {
+  header .container .navbar .dektop a {
+    font-size: 8px;
+  }
+  header .container .navbar a button {
+    width: 60px;
+    height: 20px;
+    font-size: 8px;
+  }
+  main section .container h1 {
+    font-size: 28px;
+  }
+  main section .container .cards {
+    flex-wrap: wrap;
+  }
+  main section .container .cards .card {
+    width: 100%;
+    height: 200px;
+  }
+  main section .container .cards .card h2 {
+    font-size: 16px;
+  }
+  main section .container .cards .card p {
+    font-size: 12px;
+  }
+  main section .container .cards .card img {
+    width: 70%;
+    max-width: 80px;
+    margin-left: 70%;
+  }
+  main section .container .cards .card1 {
+    width: 100%;
+    height: 200px;
+  }
+  main section .container .cards .card1 h2 {
+    font-size: 16px;
+  }
+  main section .container .cards .card1 p {
+    font-size: 12px;
+  }
+  main section .container .cards .card1 img {
+    width: 70%;
+    max-width: 80px;
+    margin-left: 70%;
+  }
+  main section .container .cards .card2 {
+    width: 100%;
+    height: 200px;
+  }
+  main section .container .cards .card2 h2 {
+    font-size: 16px;
+  }
+  main section .container .cards .card2 p {
+    font-size: 12px;
+  }
+  main section .container .cards .card2 img {
+    width: 70%;
+    max-width: 80px;
+    margin-left: 70%;
+  }
+  footer .container .finish {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  footer .container .finiw {
+    flex-wrap: wrap;
+  }
+  footer .container .finiw a {
+    font-size: 14px;
+  }
+}/*# sourceMappingURL=main.css.map */
